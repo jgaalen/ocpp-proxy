@@ -1,0 +1,5 @@
+config/upstreams.json
+*.bak*
+node_modules/
+.env
+.DS_Store

@@ -1,0 +1,1 @@
+{"name":"ocpp-proxy","version":"0.1.0","private":true,"main":"app.js","dependencies":{"ws":"^8.17.1"},"scripts":{"start":"node app.js"}}

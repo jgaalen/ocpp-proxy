@@ -1,0 +1,14 @@
+[
+  {
+    "name": "home-assistant",
+    "url": "ws://HOME_ASSISTANT_HOST:9002{path}",
+    "primary": true,
+    "allowCommands": true
+  },
+  {
+    "name": "secondary-backend",
+    "url": "wss://example.com/ocpp/{cpid}?auth=REPLACE_ME",
+    "primary": false,
+    "allowCommands": false
+  }
+]

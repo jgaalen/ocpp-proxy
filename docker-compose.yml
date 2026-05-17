@@ -1,0 +1,13 @@
+services:
+  ocpp-proxy:
+    build: ./proxy
+    container_name: ocpp-proxy
+    restart: unless-stopped
+    ports:
+      - "9003:9003"
+    volumes:
+      - ./config:/config:ro
+    environment:
+      LISTEN_PORT: "9003"
+      LOG_FRAMES: "false"
+      CONFIG_FILE: /config/upstreams.json
